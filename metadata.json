@@ -1,0 +1,6 @@
+{
+  "name": "SENGRATV",
+  "description": "SENGRATV — Entertainment Without Limits. Stream curated movies, web series, Hindi dubbed blockbusters, and anime in up to 4K HDR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
